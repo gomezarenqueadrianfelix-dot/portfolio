@@ -44,3 +44,19 @@ body {
   background-size: 40px 40px;
   min-height: 100vh;
 }
+body { font-family: "Segoe UI", Arial, sans-serif; line-height: 1.7; }
+h1 { font-size: 36px; margin-bottom: 0; }
+h2 { color: #38bdf8; margin-top: 56px; }
+ul { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+li {
+  list-style: none;
+  font-size: 16px;
+  background: #1e293b;
+  border: 1px solid #38bdf8;
+  border-radius: 20px;
+  padding: 6px 18px;
+}
+.card { max-width: 500px; border: 1px solid #334155; transition: 0.3s; }
+.card:hover { transform: translateY(-6px); border-color: #38bdf8; }
+h3 { font-size: 20px; }
+.card a { font-size: 17px; }
