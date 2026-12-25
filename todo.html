@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>To-Do List</h1>
+  <input id="task" placeholder="Ano ang gagawin mo?">
+  <button onclick="addTask()">Add</button>
+  <ul id="list"></ul>
+  <p><a href="index.html">Balik sa Portfolio</a></p>
+
+  <script>
+    function addTask() {
+      const input = document.getElementById("task");
+      if (input.value.trim() === "") return; // bawal ang blangko
+      const item = document.createElement("li"); // bagong item
+      item.textContent = input.value;
+      item.onclick = () => item.remove(); // click para burahin
+      document.getElementById("list").appendChild(item);
+      input.value = ""; // linisin ang box
+    }
+  </script>
+</body>
+</html>
