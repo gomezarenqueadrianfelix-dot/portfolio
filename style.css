@@ -27,9 +27,9 @@ p { font-size: 18px; }
 }
 .card { margin-bottom: 20px; }
 input, button {
-  font-size: 18px;
-  padding: 10px;
-  border-radius: 8px;
+  font-size: 20px;
+  padding: 12px;
+  border-radius: 10px;
 }
 button {
   background: #38bdf8;
