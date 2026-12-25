@@ -16,12 +16,12 @@
   <script>
     function addTask() {
       const input = document.getElementById("task");
-      if (input.value.trim() === "") return; // bawal ang blangko
-      const item = document.createElement("li"); // bagong item
+      if (input.value.trim() === "") return;
+      const item = document.createElement("li");
       item.textContent = input.value;
-      item.onclick = () => item.remove(); // click para burahin
+      item.onclick = () => item.remove();
       document.getElementById("list").appendChild(item);
-      input.value = ""; // linisin ang box
+      input.value = "";
     }
   </script>
 </body>
