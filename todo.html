@@ -8,20 +8,20 @@
 </head>
 <body>
   <h1>To-Do List</h1>
-  <input id="task" placeholder="Ano ang gagawin mo?">
+  <input id="task" placeholder="What do you need to do?">
   <button onclick="addTask()">Add</button>
   <ul id="list"></ul>
-  <p><a href="index.html">Balik sa Portfolio</a></p>
+  <p><a href="index.html">Back to Portfolio</a></p>
 
   <script>
     function addTask() {
       const input = document.getElementById("task");
-      if (input.value.trim() === "") return;
-      const item = document.createElement("li");
+      if (input.value.trim() === "") return; // do not add blank tasks
+      const item = document.createElement("li"); // new item
       item.textContent = input.value;
-      item.onclick = () => item.remove();
+      item.onclick = () => item.remove(); // click to delete
       document.getElementById("list").appendChild(item);
-      input.value = "";
+      input.value = ""; // clear the box
     }
   </script>
 </body>
