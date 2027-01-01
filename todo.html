@@ -14,15 +14,33 @@
   <p><a href="index.html">Back to Portfolio</a></p>
 
   <script>
-    function addTask() {
-      const input = document.getElementById("task");
-      if (input.value.trim() === "") return; // do not add blank tasks
-      const item = document.createElement("li"); // new item
-      item.textContent = input.value;
-      item.onclick = () => item.remove(); // click to delete
-      document.getElementById("list").appendChild(item);
-      input.value = ""; // clear the box
-    }
-  </script>
+  const list = document.getElementById("list");
+  let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+
+  function showTasks() {
+    list.innerHTML = "";
+    tasks.forEach((task, index) => {
+      const item = document.createElement("li");
+      item.textContent = task;
+      item.onclick = () => { tasks.splice(index, 1); saveTasks(); };
+      list.appendChild(item);
+    });
+  }
+
+  function saveTasks() {
+    localStorage.setItem("tasks", JSON.stringify(tasks));
+    showTasks();
+  }
+
+  function addTask() {
+    const input = document.getElementById("task");
+    if (input.value.trim() === "") return;
+    tasks.push(input.value);
+    input.value = "";
+    saveTasks();
+  }
+
+  showTasks();
+</script>
 </body>
 </html>
