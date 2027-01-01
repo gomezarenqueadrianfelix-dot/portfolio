@@ -1,43 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MY PORTFOLIO(ADRIAN FELIX G. ARENQUE)</title>
+    <title>Glassmorphism Login Form | CodeByGaurav</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <img src="profile.jpg" alt="Adrian Felix Arenque" class="profile">
-    <h1>ADRIAN FELIX GOMEZ ARENQUE</h1>
-    <h3>DIT 3-1 Student | PUP Institute of Technology | Aspiring Web Developer</h3>
-    <p>I am an IT student learning HTML, CSS, and JavaScript. I want to build websites that are easy to use.</p>
-    <h2>Skills:</h2>
-<ul>
-  <li>HTML</li>
-  <li>CSS</li>
-  <li>JavaScript (Beginner)</li>
-</ul>
+    <div class="wrapper">
+        <form action="">
+            <h2>Login</h2>
+            <div class="input-field">
+                <input type="email" required>
+                <label>Enter your email</label>
+            </div>
 
-<h2>Projects</h2>
-<div class="card">
-  <h3>Login Form (Practice)</h3>
-  <p>Design by CodeByGaurav. I used it to study CSS.</p>
-  <a href="template/index.html">View practice</a>
-</div>
-<div class="card">
-  <h3>Personal Portfolio</h3>
-  <p>My first website, built with HTML and CSS.</p>
-</div>
-<div class="card">
-  <h3>To-Do List</h3>
-  <p>A task list built with HTML, CSS, and JavaScript.</p>
-  <a href="todo.html">View Project</a>
-</div>
-<h2>Achievements</h2>
-<p>3rd Place, General Information Quiz Bee</p>
-<p>(PUP Institute of Technology, December 2026)</p>
-<h2>Contact Me</h2>
-<p>Email: <a href="mailto:gomezarenqueadrianfelix@gmail.com">gomezarenqueadrianfelix@gmail.com</a></p>
-<p>GitHub: <a href="https://github.com/gomezarenqueadrianfelix-dot" target="_blank">https://github.com/gomezarenqueadrianfelix-dot</a></p>
+            <div class="input-field">
+                <input type="password" required>
+                <label>Enter your password</label>
+            </div>
+
+            <div class="forget">
+                <label for="remember">
+                    <input type="checkbox" id="remember">
+                    <p>Remember me</p>
+                </label>
+                <a href="#">Forgot password?</a>
+            </div>
+            <button type="submit">Log In</button>
+
+            <div class="register">
+                <p>Don't have an account? <a href="#">Register</a></p>
+            </div>
+        </form>
+    </div>
 </body>
 </html>
